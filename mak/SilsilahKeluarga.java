@@ -1,6 +1,6 @@
 package mak;
 
-    public class SilsilahKeluarga {
+public class SilsilahKeluarga {
 
     static Node root;
 
@@ -22,8 +22,8 @@ package mak;
 
     // Tambah node
     public static void tambahNode(String parent,
-                                  String namaBaru,
-                                  boolean kiri) {
+            String namaBaru,
+            boolean kiri) {
 
         Node parentNode = cari(root, parent);
 
@@ -62,13 +62,13 @@ package mak;
     private static void hapus(Node parent, String nama) {
 
         if (parent.left != null &&
-            parent.left.nama.equalsIgnoreCase(nama)) {
+                parent.left.nama.equalsIgnoreCase(nama)) {
             parent.left = null;
             return;
         }
 
         if (parent.right != null &&
-            parent.right.nama.equalsIgnoreCase(nama)) {
+                parent.right.nama.equalsIgnoreCase(nama)) {
             parent.right = null;
             return;
         }
@@ -113,8 +113,8 @@ package mak;
     }
 
     private static String cariParent(Node node,
-                                     Node parent,
-                                     String nama) {
+            Node parent,
+            String nama) {
 
         if (node == null)
             return null;
